@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="40" viewBox="0 0 220 40">
+  <rect x="2" y="6" width="28" height="28" rx="7" fill="#F5D547"/>
+  <path d="M9 26 C13 14, 19 26, 23 14" stroke="#111" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <circle cx="9" cy="26" r="2.4" fill="#111"/><circle cx="23" cy="14" r="2.4" fill="#111"/>
+  <text x="40" y="19" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#E7E7EA">Route Planner</text>
+  <text x="40" y="33" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6E6E76">CVRP decision support</text>
+</svg>

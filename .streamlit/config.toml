@@ -5,4 +5,14 @@ maxUploadSize = 5
 gatherUsageStats = false
 
 [theme]
-base = "light"
+base = "dark"
+primaryColor = "#F5D547"
+backgroundColor = "#0C0C0E"
+secondaryBackgroundColor = "#17171B"
+textColor = "#E7E7EA"
+font = "Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+baseFontSize = 14
+
+[theme.sidebar]
+backgroundColor = "#0F0F12"
+secondaryBackgroundColor = "#17171B"

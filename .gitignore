@@ -45,3 +45,8 @@ credentials*.json
 # local run outputs (CLI --json)
 *_result.json
 results/
+
+# reporting artifacts (local only)
+report_artifacts/
+NOTE_frozen*
+Group_*_VRP_Project_Report.*
