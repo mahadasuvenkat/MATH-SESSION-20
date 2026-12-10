@@ -1,0 +1,47 @@
+# virtual environments
+.venv/
+venv/
+env/
+.virtualenv/
+Instance_1.vrp
+Instance_2.vrp
+Instance_3.vrp
+# all CVRP instance files and local dataset folders
+*.vrp
+*.VRP
+data/
+datasets/
+instances/
+NOTE.md
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# temporary files and logs
+*.tmp
+*.temp
+*.log
+solver_log*
+*.bak
+*.swp
+tmp/
+temp/
+logs/
+.DS_Store
+Thumbs.db
+
+# credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.toml
+.streamlit/secrets.toml
+credentials*.json
+
+# local run outputs (CLI --json)
+*_result.json
+results/
