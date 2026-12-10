@@ -1,0 +1,5 @@
+# Python 3.11 (tested locally with 3.11.9). Only general-purpose libraries; no optimisation solvers.
+streamlit==1.68.0
+numpy==2.4.6
+pandas==3.1.2
+plotly==7.2.0
